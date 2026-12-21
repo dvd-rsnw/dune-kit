@@ -1,0 +1,15 @@
+{
+  "name": "dune-kit",
+  "description": "The Dune kit for Claude Code: Dune spinner phrases, end-of-turn lines and tips, and sand-and-spice themes.",
+  "owner": {
+    "name": "dvd-rsnw",
+    "url": "https://github.com/dvd-rsnw"
+  },
+  "plugins": [
+    {
+      "name": "dune-kit",
+      "source": "./",
+      "description": "Arrakis for Claude Code: Dune spinner verbs, end-of-turn lines and tips, sand-and-spice terminal themes, and a matching desktop look."
+    }
+  ]
+}

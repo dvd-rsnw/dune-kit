@@ -1,0 +1,47 @@
+{
+  "name": "dune-kit",
+  "version": "0.1.0",
+  "description": "Arrakis for Claude Code: Dune spinner verbs, end-of-turn lines and tips, sand-and-spice terminal themes, and a matching desktop look.",
+  "author": {
+    "name": "dvd-rsnw",
+    "url": "https://github.com/dvd-rsnw"
+  },
+  "homepage": "https://github.com/dvd-rsnw/dune-kit",
+  "repository": "https://github.com/dvd-rsnw/dune-kit",
+  "license": "MIT",
+  "keywords": [
+    "dune",
+    "theme",
+    "spinner",
+    "fun"
+  ],
+  "userConfig": {
+    "faction": {
+      "type": "string",
+      "title": "Dune faction",
+      "description": "Whose words the spinner and the end-of-turn line use: all mixes every faction.",
+      "options": [
+        "all",
+        "fremen",
+        "atreides",
+        "bene-gesserit",
+        "mentat",
+        "harkonnen",
+        "guild"
+      ],
+      "default": "all"
+    },
+    "turnLines": {
+      "type": "boolean",
+      "title": "Dune end-of-turn lines",
+      "description": "Say \"Folded space for 12s\" in place of \"Baked for 12s\".",
+      "default": true
+    },
+    "tips": {
+      "type": "boolean",
+      "title": "Dune tips",
+      "description": "Off by default. On: show a Dune saying in place of every other spinner tip.",
+      "default": false
+    }
+  }
+}
