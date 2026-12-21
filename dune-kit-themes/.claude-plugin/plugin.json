@@ -1,7 +1,7 @@
 {
   "name": "dune-kit-themes",
   "displayName": "Unofficial Dune Kit Themes by dvd-rsnw",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unofficial, fan-made sand-and-spice terminal themes for Claude Code: Arrakis Night and Arrakis Day, from dvd-rsnw's Dune kit.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
