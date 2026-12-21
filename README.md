@@ -1,12 +1,8 @@
 # Dune kit for Claude Code
 
-*Arrakis for your terminal.* A Claude Code plugin that swaps the spinner's whimsical verbs for Dune ones, gives every turn a Dune closing line, and paints Claude Code in sand and spice.
+![Illustration of Claude Code in a terminal with the Dune kit and the Arrakis Night theme: the spinner says "Folding space…", "Facing the gom jabbar…" and "Riding Shai-Hulud…", and the turns end with "Folded space for 8s", "Recited the Litany for 14s" and "Crossed the Deep Desert for 5s".](docs/dune-spinner.gif)
 
-```
-✻ Riding Shai-Hulud…
-...
-✻ Folded space for 12s
-```
+*Arrakis for your terminal.* A Claude Code plugin that swaps the spinner's whimsical verbs for Dune ones, gives every turn a Dune closing line, and paints Claude Code in sand and spice.
 
 ## What's in it
 
@@ -131,6 +127,8 @@ claude plugin validate .     # check the manifest and hooks module
 ```
 
 The words live in `hooks/lexicon.ts`, the desktop palette in `hooks/look.ts`, and the terminal themes in `themes/`.
+
+The GIF at the top of this page is drawn, not recorded: `docs/make-spinner-gif.py` renders it with Pillow from the kit's words and the Arrakis Night colors. After you change either, make it again with `python3 docs/make-spinner-gif.py docs/dune-spinner.gif`.
 
 `dune-kit-themes/` is a second, themes-only plugin: the one submitted to Anthropic's plugin directory, which accepts hooks modules and other code only from Verified organizations. Its themes are copies of the ones in `themes/`. After you change a theme, copy it over, and check that the two match:
 
