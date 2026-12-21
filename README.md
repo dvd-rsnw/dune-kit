@@ -17,6 +17,10 @@
 - **Terminal themes.** *Arrakis Night*, spice orange and sand on dark brown, and *Arrakis Day* for light terminals.
 - **Desktop and mobile look.** In the Claude desktop and mobile apps, sessions get a matching sand-and-spice palette in light and dark mode.
 
+## What it runs
+
+The kit is a hooks module (`hooks/register.ts`) and two theme files. The module changes only words that Claude Code draws, namely the spinner phrase, the end-of-turn line and the tips, and sets the sand-and-spice palette when a session starts. It makes no network requests, reads and writes no files, and runs no commands. It doesn't change your prompts, Claude's instructions or its tool calls, and it collects, stores and sends no data. The setup script below runs only `claude plugin` commands, and only when you run it yourself.
+
 ## Install
 
 At the prompt of a Claude Code terminal session:
@@ -57,6 +61,8 @@ curl -fsSL https://raw.githubusercontent.com/dvd-rsnw/dune-kit/main/setup.sh | b
 
 Run the script again with other flags to change the options of an installed kit.
 
+The script installs the kit from this repository's marketplace, as `dune-kit@dune-kit`. If you added the kit on claude.ai instead, Claude Code already loads it as `dune-kit@synced`: don't run the script as well, or Claude Code loads two copies of the kit.
+
 ### Then pick the theme
 
 Start a new Claude Code session, run `/theme`, and choose **Arrakis Night (Dune)**. Use **Arrakis Day (Dune, light terminals)** if your terminal has a light background. The theme colors Claude Code's own text, borders and highlights; the window background behind them comes from your terminal app.
@@ -94,6 +100,16 @@ A taste of each faction:
 | Harkonnen | Floating on suspensors… | Squeezed the spice quotas for 12s |
 | Spacing Guild | Folding space… | Steered through the void for 12s |
 
+## Troubleshooting
+
+- **The Arrakis themes aren't in `/theme`.** `/theme` lists the themes of installed plugins only. Install the kit as above, start a new session, and look again. A copy loaded with `claude --plugin-dir` runs its hooks, but its themes aren't listed.
+- **The spinner still shows Claude Code's own words.** Start a new session after you install or update the kit, and check that `claude plugin list` shows `dune-kit@dune-kit` with `Status: ✔ enabled`. In the desktop app the spinner keeps Claude Code's words on purpose, because there they describe the current step; the Dune phrases show in the terminal and in VS Code.
+- **"Baked for 12s" is back.** The Dune end-of-turn lines are off. Turn **Dune end-of-turn lines** on in `/config`.
+- **No Dune tips.** They're off by default. Turn **Dune tips** on in `/config`; even then, only every other tip is a Dune one.
+- **A toast says the Arrakis look was not set.** The app didn't accept the desktop palette. The words and the terminal themes still work. Open an issue with the toast's text.
+- **`claude plugin list` shows both `dune-kit@synced` and `dune-kit@dune-kit`.** You added the kit on claude.ai and from this repository. Keep one: `claude plugin uninstall dune-kit@dune-kit` removes the second copy.
+- **Something else.** Start Claude Code with `claude --debug`. When one of the kit's hooks fails, the debug log has a line that starts with `dune-kit:`. Add that line when you open an issue.
+
 ## Uninstall
 
 ```sh
@@ -101,6 +117,10 @@ claude plugin uninstall dune-kit@dune-kit
 ```
 
 Then pick another theme in `/theme`.
+
+## Support
+
+Questions, bugs and ideas go to [GitHub issues](https://github.com/dvd-rsnw/dune-kit/issues). To report a security problem privately, follow [SECURITY.md](SECURITY.md).
 
 ## Develop
 
