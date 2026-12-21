@@ -61,6 +61,18 @@ Run the script again with other flags to change the options of an installed kit.
 
 Start a new Claude Code session, run `/theme`, and choose **Arrakis Night (Dune)**. Use **Arrakis Day (Dune, light terminals)** if your terminal has a light background. The theme colors Claude Code's own text, borders and highlights; the window background behind them comes from your terminal app.
 
+## Updating
+
+Claude Code doesn't update plugins from third-party marketplaces such as this one on its own: auto-update is off for them by default. To update the kit now, run this in your shell:
+
+```sh
+claude plugin update dune-kit@dune-kit
+```
+
+Then start a new Claude Code session, or run `/reload-plugins` in one that's open.
+
+To get new versions automatically instead, turn on auto-update for the marketplace: in a Claude Code session, run `/plugin`, go to the **Marketplaces** tab, select **dune-kit**, and turn auto-update on.
+
 ## Options
 
 Change these in `/config`, with `claude plugin configure dune-kit@dune-kit`, or by running the setup script again.

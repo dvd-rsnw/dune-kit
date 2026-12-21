@@ -1,7 +1,8 @@
 {
   "name": "dune-kit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Arrakis for Claude Code: Dune spinner verbs, end-of-turn lines and tips, sand-and-spice terminal themes, and a matching desktop look.",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "dvd-rsnw",
     "url": "https://github.com/dvd-rsnw"
