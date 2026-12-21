@@ -132,6 +132,13 @@ claude plugin validate .     # check the manifest and hooks module
 
 The words live in `hooks/lexicon.ts`, the desktop palette in `hooks/look.ts`, and the terminal themes in `themes/`.
 
+`dune-kit-themes/` is a second, themes-only plugin: the one submitted to Anthropic's plugin directory, which accepts hooks modules and other code only from Verified organizations. Its themes are copies of the ones in `themes/`. After you change a theme, copy it over, and check that the two match:
+
+```sh
+diff -r themes dune-kit-themes/themes
+claude plugin validate dune-kit-themes --profile directory
+```
+
 ## License and credits
 
 MIT, see [LICENSE](LICENSE). `hooks/make-colors.js` and `hooks/make-colors.d.ts` are copied unchanged from Claude Code's plugin-authoring kit, which builds a full desktop palette from a few colors; they are not covered by this repository's license.

@@ -1,0 +1,18 @@
+{
+  "name": "dune-kit-themes",
+  "version": "0.1.0",
+  "description": "Arrakis Night and Arrakis Day: sand-and-spice terminal themes for Claude Code, from the Dune kit.",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "dvd-rsnw",
+    "url": "https://github.com/dvd-rsnw"
+  },
+  "homepage": "https://github.com/dvd-rsnw/dune-kit/tree/main/dune-kit-themes",
+  "repository": "https://github.com/dvd-rsnw/dune-kit",
+  "license": "MIT",
+  "keywords": [
+    "dune",
+    "theme",
+    "fun"
+  ]
+}
