@@ -1,6 +1,8 @@
-# Dune kit themes for Claude Code
+# Unofficial Dune kit themes for Claude Code, by dvd-rsnw
 
 *Arrakis for your terminal.* Two Claude Code themes in sand and spice, from the [Dune kit](https://github.com/dvd-rsnw/dune-kit).
+
+This is an unofficial fan project made by [dvd-rsnw](https://github.com/dvd-rsnw). It is not made, affiliated with or endorsed by the estate of Frank Herbert or any holder of the rights to *Dune*.
 
 ## What's in it
 
@@ -35,6 +37,4 @@ Questions, bugs and ideas go to [GitHub issues](https://github.com/dvd-rsnw/dune
 
 ## License and credits
 
-MIT, see [LICENSE](LICENSE).
-
-This is an unofficial fan project. It is not affiliated with or endorsed by the estate of Frank Herbert or any holder of the rights to *Dune*.
+MIT, see [LICENSE](LICENSE). Made by [dvd-rsnw](https://github.com/dvd-rsnw) as an unofficial fan project.
